@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/f9f4d8d0-0abe-4168-a49c-eb35bc3d5b73
 
 
 
-[![Watch Ginja 2.0 — Windows Control Center](docs/media/Ginja_2.0_Video_Cover.png)](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/tag/v2.0.0)
+(https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/tag/v2.0.0)
 
 **[Watch / Download — Ginja 2.0](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/tag/v2.0.0)**  
 The next chapter: a modular workspace, controller support and expanded device diagnostics.
