@@ -1,94 +1,188 @@
-
-
-
-
-
-
-<p align="center"><img src="docs/assets/github-hero.png" alt="Ginja Live Rig Monitor: From Studio To Stage" width="100%"></p>
-
 <div align="center">
 
-## Watch The Product Showcase
+<img src="docs/media/v1_brand_mark.png" width="150" alt="GINJA brand mark">
 
-**[▶ Watch / Download — From Studio To Stage](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/tag/showcase-v1)**
+# GINJA — Live Rig Monitor
 
-https://github.com/user-attachments/assets/5513752c-b422-45b7-8ff4-940820663562
+### 2.0.0 · Windows Control Center
 
-See Ginja’s dashboard, popout monitors, and MIDI workflows in a real studio and live-performance setup.
-# Ginja Live Rig Monitor
+**Your workflow. In view.**
 
-### Explore The Project
+Monitor. Troubleshoot. Integrate. Automate.
 
-**[Start Here: Rig Integration And Software Rollout — PDF](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/download/portfolio-docs-v1/Ginja_Rig_Integration_And_Software_Rollout.pdf)**  
-The presentation companion to the video: the routing problem, integration decisions, coordinated workflows and software delivery approach.
-
-**[Go Deeper: Code Anatomy — PDF](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/download/portfolio-docs-v1/Ginja_Code_Anatomy.pdf)**  
-The technical reference connecting application features to MIDI input, rule matching, execution, dashboard feedback and diagnostics.
-
-Ginja is a working Windows application developed for my studio workflow. Application source and binaries remain private. A live demonstration is available on request.
-
-
-**Monitor · Route · Integrate · Perform · Stream · Troubleshoot**
-
-Created by **Ry Dos** · [Visual Manual](docs/USER-MANUAL.md) · [Designed PDF](docs/Ginja_Visual_User_Manual.pdf) · [Roadmap](ROADMAP.md) · [Feedback](SUPPORT.md)
+[Download 2.0](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/tag/v2.0.0) · [What's new](#whats-new-in-20) · [Install](#install) · [Engineering case study](docs/ENGINEERING_CASE_STUDY.md)
 
 </div>
 
-## A Real Rig. A Working Suite.
+![Ginja 2.0: modular workspace and connected control](docs/media/Ginja_2.0_Release_01_Workspace.png)
 
-Ginja brings system readings, MIDI activity, audio-device information and application state into one Windows workspace. Movable popouts put feedback beside the tool in use. A CC-triggered sequence editor sends ordered MIDI messages and supported OBS actions.
+*Product preview — interface captures use illustrative device readings.*
 
-The project grew from my studio and live-performance workflow. I expanded the Morningstar MC6 Pro with a custom 3D-printed setup using two Omniports and sixteen additional physical buttons. Resistor-ladder detection distinguishes the controls, Morningstar programming assigns their behavior, and Ginja maps the resulting CC messages to configured action sequences. I use Ginja in my own workflow; compatibility with other environments requires separate validation.
+## Watch the product showcases
 
-**This is a portfolio showcase. Application source and executable downloads are not publicly available.**
+[![Watch Ginja 2.0 — Windows Control Center](docs/media/Ginja_2.0_Video_Cover.png)](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/tag/v2.0.0)
 
-## The Application In Focus
+**[Watch / Download — Ginja 2.0](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/tag/v2.0.0)**  
+The next chapter: a modular workspace, controller support and expanded device diagnostics.
+The 90-second showcase uses the original branding and animated application-rendered previews.
 
-<p align="center"><img src="docs/assets/dashboard-controls.png" alt="Actual Ginja modes and dashboard controls" width="760"></p>
+**[Original showcase — From Studio To Stage](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/tag/showcase-v1)**  
+See the original studio and live-performance workflows that inspired Ginja.
 
-| Area | Current Implementation | Guide |
-| :--- | :--- | :--- |
-| Monitoring | CPU/RAM, available GPU/VRAM sensors, hardware and app cards | [Dashboard Tour](docs/USER-MANUAL.md#one-view-of-the-rig) |
-| Workspace | Popouts, alignment, appearance controls and profiles | [Popout Tour](docs/USER-MANUAL.md#feedback-where-the-work-happens) |
-| MIDI Routing | CC triggers, ordered MIDI messages, waits and supported OBS actions | [Illustrated Tutorial](docs/USER-MANUAL.md#01--observe-the-trigger) |
-| Production And Streaming | Ableton process telemetry, audio-device information and OBS WebSocket state | [OBS Workflow](docs/USER-MANUAL.md#session-state-beside-the-live-stream) |
-| Gaming And Network | Optional PresentMon displayed FPS, frame-time history, transfer rates and optional ping | [Gaming Tools](docs/USER-MANUAL.md#displayed-fps-and-frame-time-history) |
-| Troubleshooting | Events, process metrics and local session reports | [Event Monitor](docs/USER-MANUAL.md#a-timeline-for-troubleshooting) |
-| Discord | Desktop process monitoring and optional profile/Rich Presence connection | [Discord Setup](docs/USER-MANUAL.md#profile-connection-and-sharing-controls) |
+https://github.com/user-attachments/assets/5513752c-b422-45b7-8ff4-940820663562
 
-## An Input Becomes A Sequence
+## From studio to stage. From monitoring to connected control.
 
-<p align="center"><img src="docs/assets/tutorial-actions.png" alt="Actual Ginja ordered-action tutorial with example values" width="100%"></p>
+A live rig depends on hardware, software, input devices and services working together.
+Ginja began as a way to see the state of that rig and orchestrate MIDI commands.
+Version 2.0 expands it into a modular Windows control center, with independent
+floating monitors, hardware diagnostics, device feedback and configurable actions.
 
-An explicit device/channel/CC/value condition starts an ordered sequence. Supported outputs include CC, program change, note on/off, waits, OBS scene changes and start/stop recording. Test Sequence sends actual actions. Tutorial screenshots are read-only examples. The current engine does not claim arbitrary protocol routing or every planned integration.
+Ginja is an independent portfolio project built around my own studio and Windows
+workflows. I extended a Morningstar MC6 Pro using two Omniports and sixteen additional
+physical buttons in a 3D-printed resistor-ladder setup; programmed the hardware; and
+configured Ginja to match its CC messages to coordinated actions. The objective is to demonstrate practical system integration, iterative
+product development and troubleshooting rather than promise support for every device.
 
-## Product Documentation
+## What's new in 2.0
 
-- [46-Page Visual User Manual](docs/Ginja_Visual_User_Manual.pdf)
-- [Practical Configuration Workflows](docs/USER-MANUAL.md#practical-workflows)
-- [Product Release Handbook](docs/Ginja_Product_Release_Handbook.pdf)
-- [Release Notes](docs/RELEASE-NOTES.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md)
+| Workspace | Connected devices | Integration |
+|---|---|---|
+| Basic / Advanced and Simple / Detailed views | Xbox button, trigger and stick feedback | MIDI CC, notes and program changes |
+| Ten selectable dashboard modules | Bluetooth devices and optional battery readings | Configurable MIDI / OBS action sequences |
+| Dock, split, pin and close individual monitors | Opt-in keyboard and mouse feedback | Explicitly armed Xbox button-to-MIDI / OBS rules |
+| Popout scale 50–225%; values-only display | Windows playback and mic mixer | OBS, Ableton and Discord status |
+| Align to four screen edges; save and recall | Wi-Fi status and supported link readings | Event monitor, session reports and troubleshooting |
+| Clock, forecast and main-window size presets | CPU, RAM, GPU and VRAM | Local settings and configurable views |
 
-## A Manual You Can Use
+![From the original Xbox teaser to the 2.0 controller module](docs/media/Ginja_2.0_Release_02_Roadmap.png)
 
-The visual field guide covers the same workflow as the showcase, with large interface captures and step-by-step instructions. It explains what a reading means, how to configure a feature and what to check when a result is unavailable.
+*The original release announced Xbox support as an upcoming feature. This release
+implements controller monitoring through XInput and a Windows.Gaming.Input fallback.
+Preview values are illustrative; hardware support depends on drivers and device APIs.*
 
-- [Browse The Illustrated Manual](docs/USER-MANUAL.md)
-- [Read The Designed PDF](docs/Ginja_Visual_User_Manual.pdf)
-- [See Data Handling And Attribution](docs/Ginja_Portfolio_Usage_And_Attribution.pdf)
+## Install
 
-## The Engineering Story
+**Windows 10/11 · x64 · portable distribution**
 
-Explore the [Case Study](docs/CASE-STUDY.md), [Architecture](docs/ARCHITECTURE.md), [Validation Plan And Known Limits](docs/VALIDATION.md) and [Product Release Checklist](docs/RELEASE-CHECKLIST.md). These explain the problem, design decisions, evidence and path to a distributable product.
+1. Open this repository's **Releases** section and select version **v2.0.0**.
+2. Download the Windows x64 ZIP and its matching SHA-256 checksum.
+3. Verify the hash using PowerShell:
+   ```powershell
+   Get-FileHash .\Ginja-2.0.0-Windows-x64.zip -Algorithm SHA256
+   ```
+4. Extract the entire ZIP. Open the Ginja folder and launch `Ginja.exe`.
+   Keep the `_internal` folder alongside the executable.
 
-## Current Work And Planned Work
+No separate Python installation is needed for the compiled distribution.
+The binary is unsigned; Windows SmartScreen may display a warning.
+Only run a package from a trusted release after verifying the checksum.
 
-Current monitoring and CC-triggered routing are documented separately from planned Push 3 extensions, deeper Ableton integration, Synesthesia visualization, Stream Deck and Xbox-controller workflows. [Read The Roadmap](ROADMAP.md).
+See [installation and verification](docs/INSTALL.md).
+
+## Technical overview
+
+```mermaid
+flowchart LR
+    I["MIDI / Xbox input"] --> R["Rule matching"]
+    R --> A["Ordered MIDI / OBS actions"]
+    W["Windows & device APIs"] --> P["Polling / normalized state"]
+    P --> D["Dashboard modules"]
+    P --> O["Floating monitors"]
+    P --> E["Events / diagnostics"]
+```
+
+- **Python / PyQt6:** GUI, modular windows, timers, state and event handling.
+- **Mido / python-rtmidi:** MIDI input, output and message routing.
+- **Windows APIs:** XInput, Windows.Gaming.Input, Core Audio, WLAN, Bluetooth and peripheral discovery.
+- **sounddevice / psutil:** audio endpoint discovery and system/process telemetry.
+- **OBS WebSocket:** configured OBS connection and supported actions.
+- **Open-Meteo:** optional forecast for a selected city, not Windows Weather widget synchronization.
+- **PyInstaller:** portable Windows executable and bundled runtime.
+
+## Engineering behind this release
+
+| Problem observed | Response |
+|---|---|
+| Duplicate windows after packaging | Isolate frozen audio discovery using a dedicated helper and temporary JSON response. |
+| Sluggish dragging, resizing and stretched layouts | Reduce unnecessary relayout; preserve native window chrome and bound dashboard sizing. |
+| Corrupted Unicode text | Restore a known-good backup; preserve UTF-8 and validate syntax. |
+| Windows detected a controller but Ginja did not | Test the XInput API independently, then integrate state handling and feedback. |
+| Audio controls unavailable | Integrate native Core Audio access with endpoint fallback and read-back. |
+
+Read the [engineering case study](docs/ENGINEERING_CASE_STUDY.md) for symptoms,
+diagnostic evidence and implementation decisions. No unmeasured speed or latency claims
+are made.
+
+### Build verification
+
+The author's Windows PC compiled v2.0.0 using Python 3.12 and PyInstaller.
+All five release-tool checks passed; the actual frozen audio-discovery probe
+completed successfully. Original application artwork was imported, and the portable ZIP
+and checksum were created. The author reported successful application launch and
+general operation. Cross-machine portability and individual hardware acceptance tests
+are documented separately; see [validation](docs/VALIDATION_v2.0.0.md).
+
+## Build from source
+
+Use Windows x64 and Python 3.12. From the project root:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Build-Ginja.ps1
+```
+
+For a different Python installation or graphics folder, use `-PythonExe` and
+`-AssetSource`. If approved graphics are already in the repository, specify
+`-AssetSource .\src\assets`. The script uses a separate build environment and
+packages the EXE with its runtime. See [build instructions](docs/BUILD_AND_PUBLISH.md).
+
+## Important limitations and privacy
+
+- Battery, FPS, Wi-Fi and endpoint readings depend on supported hardware, drivers and
+  permissions. Unavailable values are shown as unavailable.
+- Controller routing starts in monitor-only mode; arming or testing a rule may send real
+  actions to configured targets.
+- Keyboard feedback is opt-in and session-only. Key labels may appear when typing in
+  other applications; disable feedback before entering sensitive information.
+- Ableton, OBS, MIDI and Discord integrations depend on the respective applications,
+  configuration and available APIs. Weather requires a configured city and network access.
+- The project is not affiliated with the third-party vendors represented by integrations.
+
+## Product documentation and release history
+
+### New in 2.0
+
+- [2.0 release notes](docs/RELEASE_NOTES_v2.0.0.md)
+- [Visual release brief](docs/GINJA_2.0_Release_Brief.pdf)
+- [Windows build record](docs/WINDOWS_BUILD_RECORD.md)
+- [Video showcase notes and chapters](docs/VIDEO_SHOWCASE.md)
+- [Engineering case study](docs/ENGINEERING_CASE_STUDY.md)
+- [Changelog](CHANGELOG.md) · [Current roadmap](docs/ROADMAP_v2.0.0.md)
+- [Original Studio to Stage showcase](docs/media/v1_studio.webp)
+- [MIDI routing and custom hardware](docs/media/v1_routing.webp)
+
+### Original release: studio, hardware and code anatomy
+
+- [Rig Integration And Software Rollout (PDF)](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/download/portfolio-docs-v1/Ginja_Rig_Integration_And_Software_Rollout.pdf)
+- [Code Anatomy (PDF)](https://github.com/rydos15/Ginja-Live-Rig-Monitor/releases/download/portfolio-docs-v1/Ginja_Code_Anatomy.pdf)
+- [Illustrated user manual](docs/USER-MANUAL.md) · [46-page PDF](docs/Ginja_Visual_User_Manual.pdf)
+- [Original product release handbook](docs/Ginja_Product_Release_Handbook.pdf)
+- [Original case study](docs/CASE-STUDY.md) · [Architecture](docs/ARCHITECTURE.md)
+- [Original roadmap](ROADMAP.md) · [Support](SUPPORT.md) · [Privacy](PRIVACY.md) · [Rights and attribution](RIGHTS.md)
+
+Original guides describe the v1 interface and remain available as historical references;
+use the 2.0 notes for the updated controls.
 
 ## Feedback
 
-Use the Issues tab for reproducible problems or workflow suggestions. Include the feature, exact steps, environment and redacted evidence. Find **Ginja / rydos15** on [GitHub](https://github.com/rydos15).
+Use [GitHub Issues](https://github.com/rydos15/Ginja-Live-Rig-Monitor/issues) to
+report a reproducible issue or suggest a workflow improvement. Include the Windows
+version, feature, steps, expected and actual behavior, and redacted evidence.
 
----
+## License
 
-Independent project. No manufacturer affiliation, endorsement or certification is claimed. Captures show recorded/example values. Studio screen replacements and illustrative activity are identified in the manual. [Rights And Attribution](RIGHTS.md) · [Privacy](PRIVACY.md).
+Application source: [GPL-3.0-only](LICENSE). Personal Ginja branding and artwork
+are separately reserved. See [third-party notices](THIRD_PARTY_NOTICES.md) for
+dependency licensing and artwork attribution.
+
+**Independent development by Ryan Dostaler · AI-assisted implementation and hands-on validation.**

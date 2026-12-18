@@ -1,13 +1,31 @@
-*.exe
-*.dll
-*.pyd
-*.py
-*.pyc
-*.zip
-*.jsonl
-*.log
-__pycache__/
+# Build outputs and local environments
+.build-venv/
 .venv/
-private-builds/
+venv/
 build/
 dist/
+release/
+__pycache__/
+*.py[cod]
+*.spec.bak
+# Windows/app private state (never commit)
+*.log
+*.jsonl
+*.jsonl.previous
+*.bak
+*.reg
+.env
+.env.*
+*.pem
+*.pfx
+*.p12
+*.key
+sessions/
+rig-timeline*
+Ginja-rig-report*
+settings.json
+config.json
+# Local captures awaiting review
+private-captures/
+Thumbs.db
+.DS_Store
