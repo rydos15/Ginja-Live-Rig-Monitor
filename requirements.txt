@@ -1,0 +1,13 @@
+# Windows x64; Python 3.12 recommended. Exact versions recorded at build time.
+PyQt6>=6.7,<7
+mido>=1.3,<2
+python-rtmidi>=1.5,<2
+sounddevice>=0.5,<1
+psutil>=6,<9
+obsws-python>=1.7,<2
+pypresence>=4.3,<5
+winrt-Windows.Gaming.Input>=2
+winrt-Windows.Devices.Bluetooth>=2
+winrt-Windows.Devices.Bluetooth.GenericAttributeProfile>=2
+winrt-Windows.Devices.Enumeration>=2
+winrt-Windows.Storage.Streams>=2
